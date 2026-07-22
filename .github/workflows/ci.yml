@@ -47,7 +47,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
       # `maturin develop` requires a virtualenv (it refuses to install into
@@ -104,7 +104,7 @@ jobs:
         run: |
           cargo install --locked cargo-audit
           cargo audit
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: pip-audit
